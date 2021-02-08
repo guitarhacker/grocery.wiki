@@ -4,5 +4,5 @@
 | --- | ---         | ---      | ---     |
 |1|A user should be able to shop for groceries| High | None |
 |2|A user should be able to checkout groceries with a cashier| High | None|
-|3|Redeem coupons | Low | |
+|3|Actor Redeem coupons with Cashier| Low | |
 |4|A user should be able to complain to a manager|Med||
