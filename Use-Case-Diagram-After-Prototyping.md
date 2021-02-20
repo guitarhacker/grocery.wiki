@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/guitarhacker/grocery/main/pics/Use-Case-After-Prototyping.png)
